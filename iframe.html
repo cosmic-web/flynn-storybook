@@ -551,8 +551,19 @@
     console.warn('unable to connect to top frame for connecting dev tools');
   }
 </script>
+<style>
+  /* Web buttons shrink the label above the tallest bar to zero height. */
+  .activity-bars button > [dir="auto"] {
+    flex-shrink: 0;
+  }
 
-    <script type="module" crossorigin src="./assets/iframe-BkLIxsD_.js"></script>
+  /* Paint the SVG after the positioned blur columns in the history plots. */
+  #storybook-root [role="img"] > svg {
+    position: relative;
+  }
+</style>
+
+    <script type="module" crossorigin src="./assets/iframe-C3d2bsT9.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/preload-helper-Zf8nSx-t.js">
   </head>
 
