@@ -1,0 +1,1 @@
+import{d as o,C as t}from"./HomeCards-CvLAsRZt.js";import"./iframe-BkLIxsD_.js";import"./preload-helper-Zf8nSx-t.js";import"./index-DPj8J-9K.js";const m={title:"Home/Coach",component:t,args:o},c={},p=["Message"];export{c as Message,p as __namedExportsOrder,m as default};
