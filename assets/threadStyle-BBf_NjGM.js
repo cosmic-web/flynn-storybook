@@ -1,1 +1,0 @@
-const E=12,n=28,r=8,_=48,B=56;const s={marginLeft:48,marginRight:12},U={...s,marginTop:6};function a(t,{continues:R,endsRun:T}){const A=R?6:20,o=T?20:6;return t==="flynn"?{borderRadius:20,borderTopLeftRadius:A,borderBottomLeftRadius:o}:{borderRadius:20,borderTopRightRadius:A,borderBottomRightRadius:o}}export{n as A,B,_ as F,E as T,r as a,a as b,U as c};
